@@ -1,4 +1,4 @@
-# DocQuery – Bezpečná analýza dokumentů pomocí AI
+#Bezpečná analýza dokumentů pomocí AI
 
 Webová aplikace postavená v Pythonu a Streamlitu pro rychlé vyhledávání, porovnávání a extrakci informací z interních dokumentů (**PDF, Word, Excel, PowerPoint**) s přesnou citací zdrojů (název souboru, strana, list nebo snímek).
 
